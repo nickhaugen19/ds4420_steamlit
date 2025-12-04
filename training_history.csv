@@ -1,0 +1,8 @@
+import pandas as pd
+
+df = pd.DataFrame({
+    "epoch": range(1, len(history["loss"]) + 1),
+    "loss": history["loss"],
+    "val_loss": history["val_loss"],
+})
+df.to_csv("training_history.csv", index=False)
